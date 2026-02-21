@@ -1,0 +1,57 @@
+# ------------------------------
+# Web API and app configuration
+# ------------------------------
+Flask==3.0.2
+Flask-Cors==4.0.0
+python-dotenv==1.0.1
+
+# ------------------------------
+# Database (SQLite via SQLAlchemy)
+# ------------------------------
+SQLAlchemy==2.0.25
+Flask-SQLAlchemy==3.1.1
+
+# ------------------------------
+# NLP and language understanding
+# ------------------------------
+spacy==3.7.2
+transformers==4.36.2
+sentence-transformers==2.2.2
+dateparser==1.2.0
+python-dateutil==2.8.2
+pytz==2023.3.post1
+
+# ------------------------------
+# ML, analytics, and data processing
+# ------------------------------
+scikit-learn==1.3.2
+numpy==1.26.3
+pandas==2.1.4
+
+# ------------------------------
+# Google Calendar Integration
+# ------------------------------
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.107.0
+
+# ------------------------------
+# PyTorch (CPU-only)
+# ------------------------------
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.1.2+cpu
+
+# ------------------------------
+# Testing
+# ------------------------------
+pytest==7.4.4
+pytest-flask==1.3.0
+requests==2.31.0
+tqdm==4.66.1
+Faker==22.0.0
+
+# ------------------------------
+# Code quality and formatting
+# ------------------------------
+black==23.12.1
+flake8==6.1.0
